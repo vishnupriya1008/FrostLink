@@ -1,0 +1,137 @@
+[
+  {
+    "serviceId": "BUS101",
+    "source": "Delhi",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T10:00:00",
+    "arrivalTime": "2026-12-19T17:00:00",
+    "farePaise": 120000
+  },
+  {
+    "serviceId": "TR102",
+    "source": "Delhi",
+    "destination": "Dehradun",
+    "transportMode": "TRAIN",
+    "departureTime": "2026-12-19T10:30:00",
+    "arrivalTime": "2026-12-19T15:00:00",
+    "farePaise": 60000
+  },
+  {
+    "serviceId": "BUS103",
+    "source": "Dehradun",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T15:30:00",
+    "arrivalTime": "2026-12-19T17:30:00",
+    "farePaise": 20000
+  },
+  {
+    "serviceId": "TR104",
+    "source": "Delhi",
+    "destination": "Haridwar",
+    "transportMode": "TRAIN",
+    "departureTime": "2026-12-19T11:00:00",
+    "arrivalTime": "2026-12-19T15:00:00",
+    "farePaise": 35000
+  },
+  {
+    "serviceId": "BUS105",
+    "source": "Haridwar",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T15:45:00",
+    "arrivalTime": "2026-12-19T18:30:00",
+    "farePaise": 25000
+  },
+  {
+    "serviceId": "BUS106",
+    "source": "Delhi",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T12:00:00",
+    "arrivalTime": "2026-12-19T20:00:00",
+    "farePaise": 45000
+  },
+  {
+    "serviceId": "TR107",
+    "source": "Delhi",
+    "destination": "Meerut",
+    "transportMode": "TRAIN",
+    "departureTime": "2026-12-19T10:15:00",
+    "arrivalTime": "2026-12-19T12:00:00",
+    "farePaise": 15000
+  },
+  {
+    "serviceId": "BUS108",
+    "source": "Meerut",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T12:30:00",
+    "arrivalTime": "2026-12-19T19:00:00",
+    "farePaise": 40000
+  },
+  {
+    "serviceId": "BUS109",
+    "source": "Delhi",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T09:40:00",
+    "arrivalTime": "2026-12-19T16:00:00",
+    "farePaise": 50000
+  },
+  {
+    "serviceId": "TR110",
+    "source": "Delhi",
+    "destination": "Rishikesh",
+    "transportMode": "TRAIN",
+    "departureTime": "2026-12-19T11:30:00",
+    "arrivalTime": "2026-12-19T16:00:00",
+    "farePaise": 50000
+  },
+  {
+    "serviceId": "BUS111",
+    "source": "Rishikesh",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T16:45:00",
+    "arrivalTime": "2026-12-19T19:30:00",
+    "farePaise": 25000
+  },
+  {
+    "serviceId": "BUS112",
+    "source": "Haridwar",
+    "destination": "Dehradun",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T15:30:00",
+    "arrivalTime": "2026-12-19T17:00:00",
+    "farePaise": 12000
+  },
+  {
+    "serviceId": "BUS113",
+    "source": "Dehradun",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T17:30:00",
+    "arrivalTime": "2026-12-19T19:30:00",
+    "farePaise": 18000
+  },
+  {
+    "serviceId": "BUS114",
+    "source": "Haridwar",
+    "destination": "Rishikesh",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T15:30:00",
+    "arrivalTime": "2026-12-19T16:15:00",
+    "farePaise": 10000
+  },
+  {
+    "serviceId": "BUS115",
+    "source": "Delhi",
+    "destination": "Mussoorie",
+    "transportMode": "BUS",
+    "departureTime": "2026-12-19T22:00:00",
+    "arrivalTime": "2026-12-20T06:00:00",
+    "farePaise": 40000
+  }
+]
