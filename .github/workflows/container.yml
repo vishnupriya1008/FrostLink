@@ -1,0 +1,37 @@
+name: FrostLink container
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build the public demo
+        run: docker build -t frostlink-demo .
+      - name: Test the packaged frontend and API
+        run: |
+          set -eu
+          docker run -d --memory=512m -e PORT=10001 -p 127.0.0.1:10001:10001 --name demo frostlink-demo
+          trap 'docker logs --tail 40 demo; docker rm -f demo' EXIT
+          base=http://127.0.0.1:10001
+          curl -fsS --retry 30 --retry-all-errors --retry-delay 2 --max-time 5 "$base/actuator/health" -o health.json
+          jq -e '.status=="UP"' health.json
+          curl -fsS "$base/" -o page.html
+          grep -q 'id="root"' page.html
+          js=$(grep -oE '/assets/[^"]+\.js' page.html | head -1)
+          test -n "$js"
+          curl -fsS "$base$js" -o bundle.js
+          test -s bundle.js
+          curl -fsS "$base/api/v1/recovery/network" -o network.json
+          jq -e '.storageSource=="LOCAL_JSON" and .totalServices==15 and .totalStations==6' network.json
+          curl -fsS -H 'Content-Type: application/json' --data-binary @frontend/src/demo.json "$base/api/v1/journeys/plan" -o plan.json
+          jq -e '.action=="RECOVER" and (.recovery.alternatives | length)==5' plan.json
