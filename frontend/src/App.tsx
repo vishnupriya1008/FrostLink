@@ -1,3 +1,4 @@
+import TimetableStatus from './TimetableStatus'
 import {useEffect, useState} from 'react'
 import demo from './demo.json'
 
@@ -131,7 +132,9 @@ export default function App(){
  <main className="wrap">
  <div className="hero"><Landscape/><div><small>WINTER JOURNEY SIMULATOR</small><h1>Chennai <Icon name="arrow"/> Mussoorie</h1>
  <span>18–19 Dec 2026 &nbsp; · &nbsp; 4 booked legs &nbsp; · &nbsp; Train + bus</span></div></div>
- <nav aria-label="Scenarios"><b>Scenarios</b>{presets.map(([title,patch])=>{
+ <TimetableStatus />
+ <nav aria-label="Scenarios">
+ <b>Scenarios</b>{presets.map(([title,patch])=>{
  const next={...initial,...patch}
  return <button key={title} aria-pressed={JSON.stringify(next)===JSON.stringify(s)} onClick={()=>set(next)}>{title}</button>
  })}</nav>
