@@ -20,12 +20,17 @@ public class RecoveryController {
     }
 
     @GetMapping("/network")
-    public Map<String, Object> networkSummary() {
-        return Map.of("totalStations", repository.getStationCount(),
-                "totalServices", repository.getServiceCount(),
-                "dataSource", RecoveryService.DATA_SOURCE,
-                "currency", "INR", "timezone", "Asia/Kolkata");
-    }
+public Map<String, Object> networkSummary() {
+
+    return Map.of(
+            "totalStations", repository.getStationCount(),
+            "totalServices", repository.getServiceCount(),
+            "dataSource", RecoveryService.DATA_SOURCE,
+            "storageSource", repository.getStorageSource(),
+            "currency", "INR",
+            "timezone", "Asia/Kolkata"
+    );
+}
 
     @PostMapping("/search")
     public RecoveryResponse searchRoutes(@Valid @RequestBody RecoveryRequest request) {
