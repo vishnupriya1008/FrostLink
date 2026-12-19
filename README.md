@@ -1,5 +1,13 @@
 # FrostLink
+[![FrostLink CI](https://github.com/vishnupriya1008/FrostLink/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vishnupriya1008/FrostLink/actions/workflows/ci.yml)
+[![Container Smoke Test](https://github.com/vishnupriya1008/FrostLink/actions/workflows/container.yml/badge.svg?branch=main)](https://github.com/vishnupriya1008/FrostLink/actions/workflows/container.yml)
 
+![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.1-6DB33F?logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-TypeScript-087EA4?logo=react&logoColor=white)
+![Amazon DynamoDB](https://img.shields.io/badge/Amazon-DynamoDB-4053D6)
+![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Simulator-00875A)](https://frostlink-lbib.onrender.com/)
 **A 40-minute delay leaves just enough time to change trains in Delhi. At 41 minutes, three booked legs are affected.**
 
 FrostLink simulates a winter trip from Chennai to Mussoorie. It identifies the first connection a traveller misses, shows which later bookings are affected and compares replacement routes by arrival time, extra fare and transfers.
